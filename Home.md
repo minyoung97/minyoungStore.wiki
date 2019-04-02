@@ -54,5 +54,5 @@ viewProduct.jsp페이지에는 얻어온 product의 이름과 같은 image와 pr
 		</div>
 	</div>
 
-
+![image](https://user-images.githubusercontent.com/35183550/55380063-ff964800-5559-11e9-99d6-1b8bc7ba764a.png)
 
