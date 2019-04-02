@@ -21,10 +21,10 @@
 	</definition>
 
 viewProduct.jsp페이지에는 얻어온 product의 이름과 같은 image와 product의 정보를 띄운다.
+
      <%@ page language="java" contentType="text/html; charset=UTF-8"
 	pageEncoding="UTF-8"%>
     <%@ taglib uri="http://java.sun.com/jsp/jstl/core" prefix="c"%>
-
     <div class="container-wrapper">
 	<div class="container">
 		<h2>Product Detail</h2>
